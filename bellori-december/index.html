@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bellori · December 2026 · Instagram preview</title>
+<style>
+:root{--ink:#000;--mute:#737373;--line:#dbdbdb;--bg:#fff;--blue:#0095f6}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fafafa;color:var(--ink);font:14px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:470px;margin:0 auto;background:var(--bg);min-height:100vh;border-left:1px solid #efefef;border-right:1px solid #efefef}
+.note{background:#1E1B19;color:#E2E2E2;text-align:center;font-size:12px;letter-spacing:.02em;padding:9px 12px}
+.note b{color:#fff;font-weight:600}
+.top{display:flex;align-items:center;gap:6px;height:44px;padding:0 16px;border-bottom:1px solid #efefef;position:sticky;top:0;background:#fff;z-index:5}
+.top h1{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.top .v{width:15px;height:15px}
+.top .sp{flex:1}
+.top svg{width:24px;height:24px}
+.head{display:flex;align-items:center;gap:24px;padding:16px 16px 0}
+.av{width:86px;height:86px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;flex:none;overflow:hidden}
+.av svg{width:74%;height:auto}
+.stats{display:flex;flex:1;justify-content:space-around;text-align:center}
+.stats b{display:block;font-size:16px;font-weight:600}
+.stats span{font-size:13px}
+.bio{padding:12px 16px 0;font-size:14px}
+.bio .nm{font-weight:600}
+.bio .cat{color:var(--mute)}
+.bio a{color:#00376b;font-weight:600;text-decoration:none}
+.btns{display:flex;gap:6px;padding:14px 16px 0}
+.btns div{flex:1;text-align:center;font-weight:600;font-size:14px;padding:7px 0;border-radius:8px;background:#efefef}
+.btns .f{background:var(--blue);color:#fff}
+.tabs{display:flex;margin-top:16px;border-top:1px solid var(--line)}
+.tabs div{flex:1;display:grid;place-items:center;height:44px;color:var(--mute)}
+.tabs .on{color:var(--ink);box-shadow:inset 0 1px 0 var(--ink)}
+.tabs svg{width:24px;height:24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.tile{position:relative;aspect-ratio:3/4;overflow:hidden;background:#eee;cursor:pointer;display:block;width:100%}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile .ico{position:absolute;top:7px;right:7px;width:20px;height:20px;filter:drop-shadow(0 0 2px rgba(0,0,0,.45))}
+.tile .dt{position:absolute;left:6px;bottom:6px;background:rgba(0,0,0,.62);color:#fff;font-size:11px;font-weight:600;padding:3px 7px;border-radius:5px;letter-spacing:.01em;backdrop-filter:blur(4px)}
+.tile:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
+.foot{padding:18px 16px 28px;color:var(--mute);font-size:12px;text-align:center}
+/* viewer */
+.vw{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:20;display:none;align-items:center;justify-content:center;padding:12px}
+.vw.on{display:flex}
+.card{background:#fff;width:100%;max-width:470px;max-height:100%;overflow:auto;border-radius:10px}
+.ph{display:flex;align-items:center;gap:10px;padding:10px 12px}
+.ph .mini{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.ph .mini svg{width:76%}
+.ph b{font-weight:600;font-size:14px}
+.ph .sp{flex:1}
+.x{font-size:26px;line-height:1;padding:0 4px}
+.media{position:relative;background:#000;aspect-ratio:4/5}
+.media.reel{aspect-ratio:9/16;max-height:72vh;margin:0 auto}
+.media img,.media video{width:100%;height:100%;object-fit:cover;display:block}
+.media video{object-fit:contain;background:#000}
+.track{display:flex;height:100%;transition:transform .3s ease}
+.track>*{flex:0 0 100%}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.85);display:grid;place-items:center;font-size:18px;color:#262626;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.nav.l{left:8px}.nav.r{right:8px}
+.cnt{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;padding:3px 8px;border-radius:12px}
+.dots{display:flex;justify-content:center;gap:4px;padding:10px 0 0}
+.dots i{width:6px;height:6px;border-radius:50%;background:#c7c7c7}
+.dots i.on{background:var(--blue)}
+.acts{display:flex;gap:14px;padding:8px 12px 4px;align-items:center}
+.acts svg{width:24px;height:24px}
+.acts .sp{flex:1}
+.cap{padding:2px 12px 0;white-space:pre-line;font-size:14px}
+.cap b{font-weight:600}
+.cap .tg{color:#00376b}
+.when{padding:8px 12px 14px;color:var(--mute);font-size:11px;text-transform:uppercase;letter-spacing:.02em}
+@media (min-width:520px){.wrap{margin-top:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="note"><b>Preview</b> · December 2026 · how @bellori.official will look once these 9 posts go live. Tap a post to open it.</div>
+  <div class="top">
+    <h1>bellori.official</h1>
+    <span class="sp"></span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </div>
+  <div class="head">
+    <div class="av"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9855.99 5544"><g fill="#1E1B19">
+<path d="M3089.02,4175.99v-380.33h33.13l173.87,296.65h-17.37l172.24-296.65h33.13v380.33h-38.57v-320.02h9.24l-158.68,271.67h-19l-159.76-271.67h10.33v320.02h-38.57Z"/>
+<path d="M3818.72,4175.99l173.87-380.33h39.66l173.87,380.33h-42.37l-159.74-356.98h16.31l-159.76,356.98h-41.830ZM3887.19,4074.4l11.96-32.62h221.14l11.96,32.62h-245.06Z"/>
+<path d="M4540.85,4175.99v-380.33h142.34c32.25,0,59.95,5.15,83.14,15.48,23.17,10.33,41.03,25.19,53.53,44.55,12.48,19.39,18.74,42.84,18.74,70.36s-6.26,49.91-18.74,69.29c-12.5,19.36-30.36,34.22-53.530,44.55-23.19,10.33-50.89,15.48-83.14,15.48h-120.06l17.91-18.48v139.11h-40.2ZM4581.05,4040.15l-17.91-19h118.99c38.03,0,66.91-8.34,86.66-25.010,19.72-16.64,29.61-40.02,29.61-70.1s-9.89-53.97-29.61-70.62c-19.75-16.67-48.64-25.01-86.66-25.010h-118.99l17.91-19.03v228.75ZM4800.55,4175.99l-97.79-138.02h43.46l98.36,138.02h-44.03Z"/>
+<path d="M5205.35,4175.99v-380.33h164.09c42.37,0,75.25,8.52,98.62,25.52,23.37,17.03,35.05,41.13,35.050,72.27,0,20.66-4.81,38.03-14.39,52.16-9.6,14.13-22.65,24.82-39.14,32.05-16.49,7.27-34.51,10.87-54.05,10.87l9.24-13.05c24.25,0,45.17,3.73,62.75,11.16,17.58,7.43,31.24,18.46,41.03,33.13,9.78,14.68,14.65,32.87,14.65,54.62,0,32.23-11.86,57.23-35.57,74.96-23.74,17.76-59.51,26.64-107.32,26.64h-174.96ZM5245.55,4142.86h134.22c33.31,0,58.86-5.72,76.62-17.14,17.73-11.39,26.61-29.61,26.61-54.59s-8.88-42.66-26.61-54.07c-17.76-11.42-43.31-17.11-76.62-17.11h-138.56v-33.13h125.52c30.44,0,54.07-5.8,70.9-17.39,16.85-11.6,25.29-28.81,25.29-51.62s-8.44-40.48-25.29-51.9c-16.83-11.42-40.46-17.11-70.9-17.11h-121.17v314.07Z"/>
+<path d="M5886.7,4175.99v-380.33h40.2v345.57h213.01v34.76h-253.21Z"/>
+<path d="M6518.61,4141.23h228.75v34.76h-268.95v-380.33h260.79v34.76h-220.59v310.8ZM6514.27,3965.73h201.05v34.22h-201.05v-34.22Z"/>
+<path d="M3516.73,1768.04c-879.46,0-1102.77,943.62-417.7,1240.45,122.59,53.08,256.56,75.83,389.89,75.83h438.55l-1.26-118.8h-419.59c-86.57,0-173.15-22.75-244.55-71.41-99.84-68.25-213.59-156.08-235.07-390.52h1304.28s39.18-735.55-814.54-735.55ZM3026.99,2384.79c0-218.42,175.4-497.95,472.67-497.950,462.56,0,506.8,497.95,506.8,497.95h-979.47ZM7605.2,3084.4h319.51v-967.46c0-109.32,96.29-198.42,205.61-198.42h408.22v-118.17h-421.49c-282.47,0-511.85,228.75-511.85,511.85v772.2ZM6571.12,1767.95c-448.03,0-811.38,293.84-811.38,666.04s363.35,666.04,811.38,666.04,812.01-293.84,812.01-666.04-363.35-666.04-812.01-666.04ZM6571.12,2981.23c-273.62,0-495.42-245.18-495.42-547.24s221.8-547.24,495.42-547.24,496.05,244.55,496.05,547.24-221.8,547.24-496.05,547.24ZM9041.81,1684.59v-316.59h-316.59l.63,316.59h315.96ZM9041.81,3084.29v-1284.06h-316.59l.63,1284.06h315.96ZM5499.52,3084.29v-1716.29h-324.41v1716.29h324.41ZM4864.84,3084.29v-1716.29h-316.59v1716.29h316.59ZM2048.95,3084.55c240.76,0,436.02-195.890,434.76-436.65-.63-240.13-195.26-434.13-434.76-434.13,186.77-.32,335.39-190.1,335.39-376.95,0-230.65-177.41-458.51-535.08-458.51H814.18l1.26,1706.24h1233.5ZM1131.41,2965.75v-1469.27h638.87c171.35,0,297.46,110.95,297.46,340.34,0,188.11-120.39,329.550-253.86,329.55h-523.86v118.8h539.66c178.2,0,330.1,161.77,330.1,339.97s-151.9,340.6-330.1,340.6h-698.27Z"/>
+</g></svg>
+</div>
+    <div class="stats">
+      <div><b id="np">9</b><span>posts</span></div>
+      <div><b>Dec</b><span>2026</span></div>
+    </div>
+  </div>
+  <div class="bio">
+    <div class="nm">Bellori</div>
+    <div class="cat">Marble company</div>
+    <div>Natural marble from the Sultanate of Oman, since 1974.</div>
+    <a href="https://bellori.om" target="_blank" rel="noopener">bellori.om</a>
+  </div>
+  <div class="btns"><div class="f">Follow</div><div>Message</div><div>Contact</div></div>
+  <div class="tabs">
+    <div class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 8h18M8 3l3 5M14 3l3 5M10 12v6l5-3z"/></svg></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M6 19c1.5-3 4-4 6-4s4.5 1 6 4"/></svg></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="foot">Prepared by Crete Agency for Bellori · dates are the planned publishing days (Muscat time)</div>
+</div>
+
+<div class="vw" id="vw" role="dialog" aria-modal="true" aria-label="Post">
+  <div class="card" id="card"></div>
+</div>
+
+<script>
+const POSTS=[{"n": 1, "date": "Tue 1 Dec", "time": "08:00", "full": "Tuesday 1 December 2026 \u00b7 08:00 Muscat, at sunrise", "type": "reel", "cover": "487081e0c2.jpg", "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3IJIQYCha082MopncfhpgIZZoiD/74ab3271-b58e-4159-8f71-2f8d54243e51.mp4", "poster": "b264f7ab34.jpg", "cap": "First light.\n\nSince 1974 the quarry at Yanqul has stood in the mountains of Oman, waiting through every night.\n\nThis morning the light reaches it under its own name.\n\nIt was always here. Now it has a name. Bellori.\n\nNatural marble from the Sultanate of Oman, since 1974.\n\n#Bellori #OmaniMarble #NaturalMarble", "tags": "#Bellori #OmaniMarble #NaturalMarble"}, {"n": 2, "date": "Thu 3 Dec", "full": "Thursday 3 December 2026", "type": "carousel", "slides": ["8a7d840aa9.jpg", "e971aff021.jpg", "aa2b1089ac.jpg", "5d0a22e6d1.jpg", "1943dcb263.jpg", "cbc8c21cf3.jpg"], "cap": "Before dawn.\n\nOne frame of the Yanqul quarry, held still from night to first light. Nothing in it is new. The mountain, the quarry faces and the marble inside them were always here.\n\nWhat arrives this week is the name.\n\nNatural marble from the Sultanate of Oman, since 1974.", "tags": ""}, {"n": 3, "date": "Mon 7 Dec", "full": "Monday 7 December 2026", "type": "post", "slides": ["5c99b785e6.jpg"], "cap": "Since 1974.\n\nLong before the first block was cut, the mountain was keeping a secret.\n\nLayer upon layer, white, grey and deep maroon, it waited in the dark at Yanqul.\n\nNow the secret has a name.\n\nNatural marble from the Sultanate of Oman, since 1974.\n\n#Bellori #OmaniMarble #NaturalMarble", "tags": "#Bellori #OmaniMarble #NaturalMarble"}, {"n": 4, "date": "Thu 10 Dec", "full": "Thursday 10 December 2026", "type": "reel", "cover": "c1013493de.jpg", "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3IJIQYCha082MopncfhpgIZZoiD/fa9cd2f6-20fb-44e0-b699-3ae99d7d1373.mp4", "poster": "c1013493de.jpg", "cap": "Al Asriyah is now Bellori.\n\nSome things do not change. They wait.\n\nThe mountain keeps its silence. The light keeps its hour. And deep in the stone, the marble keeps what it was given long before any of us.\n\nWe only gave it a name.\n\nNatural marble from the Sultanate of Oman, since 1974.\n\n#Bellori #AlAsriyah #OmaniMarble #NaturalMarble", "tags": "#Bellori #AlAsriyah #OmaniMarble #NaturalMarble"}, {"n": 5, "date": "Mon 14 Dec", "full": "Monday 14 December 2026", "type": "reel", "cover": "a297fc55d5.jpg", "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3IJIQYCha082MopncfhpgIZZoiD/0657b150-fc72-4290-bda2-1a88e4b1bae7.mp4", "poster": "a297fc55d5.jpg", "cap": "You named it.\n\nFor half a century the marble of Yanqul kept its silence, layer upon layer, in the dark.\n\nThen many voices chose one word.\n\nNow the marble answers to its name.\n\nNatural marble from the Sultanate of Oman, since 1974.\n\n#Bellori #OmaniMarble #NaturalMarble", "tags": "#Bellori #OmaniMarble #NaturalMarble"}, {"n": 6, "date": "Thu 17 Dec", "full": "Thursday 17 December 2026", "type": "reel", "cover": "705f1492e9.jpg", "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3IJIQYCha082MopncfhpgIZZoiD/797c8281-2bef-4565-844c-219718755596.mp4", "poster": "705f1492e9.jpg", "cap": "Same heritage. A new identity.\n\nFor fifty-two years, Al Asriyah listened to the mountain and carried its marble into the world.\n\nThe stone has not changed. Nor has the quarry, nor the patience behind every block.\n\nOnly the name was waiting. Bellori.\n\nNatural marble from the Sultanate of Oman, since 1974.\n\n#Bellori #AlAsriyah #OmaniMarble #NaturalMarble", "tags": "#Bellori #AlAsriyah #OmaniMarble #NaturalMarble"}, {"n": 7, "date": "Mon 21 Dec", "full": "Monday 21 December 2026", "type": "reel", "cover": "d81107664c.jpg", "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3IJIQYCha082MopncfhpgIZZoiD/352d81ca-e7bb-443c-8389-a662cc408ddc.mp4", "poster": "d81107664c.jpg", "cap": "First shift.\n\nIn Sohar, the morning enters the hall before anyone speaks. Water meets blade, blade meets block, and the mountain begins to show what it was keeping.\n\nNothing here is rushed.\n\nNatural marble from the Sultanate of Oman, since 1974.\n\n#Bellori #OmaniMarble #NaturalMarble", "tags": "#Bellori #OmaniMarble #NaturalMarble"}, {"n": 8, "date": "Thu 24 Dec", "full": "Thursday 24 December 2026", "type": "carousel", "slides": ["103b9dbbbe.jpg", "396cd78897.jpg", "87bf5e4085.jpg", "f599779e85.jpg", "10b55fb246.jpg", "20726cb45d.jpg", "7e8fb05f06.jpg", "3926195d8e.jpg"], "cap": "Seven marbles.\n\nDrawn from our quarries in Yanqul, seven characters with one origin: Moon Grey, Volha Grey, Royal Maroon, Breccia Barone, Doir Beige, Danno Cream, Meca Black.\n\nDifferent depths, different veins. Each woke to the same first light.\n\nNatural marble from the Sultanate of Oman, since 1974.\n\n#Bellori #OmaniMarble #NaturalMarble", "tags": "#Bellori #OmaniMarble #NaturalMarble"}, {"n": 9, "date": "Thu 31 Dec", "full": "Thursday 31 December 2026", "type": "carousel", "slides": ["db8bbfd2b6.jpg", "d49627b432.jpg", "567cca2af4.jpg"], "cap": "Last light.\n\nThe final evening of the year settles over Yanqul, as quietly as it found us on the first of December.\n\nThe mountain keeps the day. Tomorrow, first light again.\n\nHappy New Year, from all of us at Bellori.\n\nNatural marble from the Sultanate of Oman, since 1974.\n\n#Bellori #OmaniMarble #NaturalMarble", "tags": "#Bellori #OmaniMarble #NaturalMarble"}];
+const LOGO=document.querySelector('.av').innerHTML;
+const I={
+ reel:'<svg class="ico" viewBox="0 0 24 24" fill="#fff"><path d="M2 7.5V17a5 5 0 0 0 5 5h10a5 5 0 0 0 5-5V7.5zM10 11l6 3.5-6 3.5zM7.4 2 9.9 6H6l-2.4-3.8A5 5 0 0 1 7 2zM15.8 2l2.5 4h-4.3l-2.5-4zM22 6h-1.7l-2.5-4A5 5 0 0 1 22 6z"/></svg>',
+ carousel:'<svg class="ico" viewBox="0 0 24 24" fill="#fff"><path d="M19 2H8a3 3 0 0 0-3 3v11a3 3 0 0 0 3 3h11a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zM2 8v11a3 3 0 0 0 3 3h11a1 1 0 0 0 0-2H5a1 1 0 0 1-1-1V8a1 1 0 0 0-2 0z"/></svg>',
+ post:''};
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'})[c]);
+const grid=document.getElementById('grid');
+[...POSTS].reverse().forEach(p=>{
+  const b=document.createElement('button');b.className='tile';
+  b.setAttribute('aria-label',`Post ${p.n}, ${p.full}`);
+  const cov=p.cover||p.slides[0];
+  b.innerHTML=`<img src="${cov}" alt="" loading="lazy">${I[p.type]||''}<span class="dt">${p.date}${p.time?' · '+p.time:''}</span>`;
+  b.onclick=()=>openPost(p);grid.append(b);
+});
+const vw=document.getElementById('vw'),card=document.getElementById('card');
+function capHTML(p){
+  const parts=p.cap.split('\n\n');let tags='';
+  if(parts[parts.length-1].startsWith('#'))tags=parts.pop();
+  return `<b>bellori.official</b> ${esc(parts.join('\n\n'))}${tags?'\n\n<span class="tg">'+esc(tags)+'</span>':''}`;
+}
+function openPost(p){
+  let media='';
+  if(p.type==='reel'){
+    media=`<div class="media reel"><video src="${p.video}" poster="${p.poster}" controls playsinline autoplay></video></div>`;
+  }else{
+    const n=p.slides.length;
+    media=`<div class="media"><div class="track" id="trk">${p.slides.map(s=>`<img src="${s}" alt="">`).join('')}</div>${n>1?`<span class="cnt" id="cnt">1/${n}</span><button class="nav l" id="pv" aria-label="Previous">‹</button><button class="nav r" id="nx" aria-label="Next">›</button>`:''}</div>${n>1?`<div class="dots" id="dots">${p.slides.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`:''}`;
+  }
+  card.innerHTML=`<div class="ph"><div class="mini">${LOGO}</div><b>bellori.official</b><span class="sp"></span><button class="x" id="cl" aria-label="Close">×</button></div>${media}
+  <div class="acts"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><path d="M16.8 3.5A4.9 4.9 0 0 0 12 6.2a4.9 4.9 0 0 0-4.8-2.7A5.2 5.2 0 0 0 2 9c0 6.1 10 12 10 12s10-5.9 10-12a5.2 5.2 0 0 0-5.2-5.5z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><path d="M20.7 16.9A10 10 0 1 0 17 20.6L22 22z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><path d="M22 3 9.2 10.1M11.7 20.3 22 3H2l7.2 7.1z"/></svg><span class="sp"></span><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><path d="M20 21 12 13.4 4 21V3h16z"/></svg></div>
+  <div class="cap">${capHTML(p)}</div><div class="when">${p.full}</div>`;
+  vw.classList.add('on');document.body.style.overflow='hidden';
+  document.getElementById('cl').onclick=close;
+  if(p.type!=='reel'&&p.slides.length>1){
+    let i=0;const n=p.slides.length,trk=document.getElementById('trk'),cnt=document.getElementById('cnt'),dots=[...document.querySelectorAll('#dots i')];
+    const go=k=>{i=Math.max(0,Math.min(n-1,k));trk.style.transform=`translateX(${-100*i}%)`;cnt.textContent=`${i+1}/${n}`;dots.forEach((d,j)=>d.classList.toggle('on',j===i));pv.style.visibility=i?'visible':'hidden';nx.style.visibility=i<n-1?'visible':'hidden'};
+    const pv=document.getElementById('pv'),nx=document.getElementById('nx');pv.onclick=()=>go(i-1);nx.onclick=()=>go(i+1);
+    let x0=null;trk.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+    trk.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(i+(dx<0?1:-1));x0=null});
+    vw._key=e=>{if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)};go(0);
+  }else vw._key=null;
+}
+function close(){const v=card.querySelector('video');if(v)v.pause();vw.classList.remove('on');card.innerHTML='';document.body.style.overflow=''}
+vw.addEventListener('click',e=>{if(e.target===vw)close()});
+document.addEventListener('keydown',e=>{if(!vw.classList.contains('on'))return;if(e.key==='Escape')close();else if(vw._key)vw._key(e)});
+</script>
+</body>
+</html>
